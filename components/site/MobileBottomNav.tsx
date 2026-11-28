@@ -9,7 +9,7 @@ import { LEADS_WHATSAPP_NUMBER } from "@/lib/leads/config";
 
 export function MobileBottomNav() {
   const { t } = useI18n();
-  const pathname = localizeHref(usePathname(), "fa");
+  const pathname = localizeHref(usePathname(), "en");
 
   const waMsg = encodeURIComponent(t("fab.whatsapp.msg"));
   const waHref = `https://wa.me/${LEADS_WHATSAPP_NUMBER}?text=${waMsg}`;

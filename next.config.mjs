@@ -12,6 +12,17 @@ const nextConfig = {
   skipTrailingSlashRedirect: true,
   async redirects() {
     return [
+      // English became the unprefixed default locale; Persian moved to /fa.
+      {
+        source: "/en",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/en/:path*",
+        destination: "/:path*/",
+        permanent: true,
+      },
       {
         source: "/insights",
         destination: "/blog",
@@ -19,7 +30,7 @@ const nextConfig = {
       },
       {
         source: "/iran-uae-commercial-disputes",
-        destination: "/corporate-commercial-disputes/",
+        destination: "/fa/corporate-commercial-disputes/",
         permanent: true,
       },
     ];

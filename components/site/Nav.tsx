@@ -43,7 +43,7 @@ const serviceLinks = [
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const pathname = localizeHref(usePathname(), "fa");
+  const pathname = localizeHref(usePathname(), "en");
   const { t, lang, dir } = useI18n();
   const servicesActive = serviceLinks.some((link) => pathname === link.to);
 

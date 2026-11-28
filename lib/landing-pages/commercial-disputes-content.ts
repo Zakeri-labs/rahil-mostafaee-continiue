@@ -10,8 +10,8 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
     hero: {
       breadcrumbLabel: "مسیر صفحه",
       breadcrumb: [
-        { name: "خانه", href: "/" },
-        { name: "خدمات حقوقی در امارات", href: "/services" },
+        { name: "خانه", href: "/fa" },
+        { name: "خدمات حقوقی در امارات", href: "/fa/services" },
         { name: "اختلافات و دعاوی تجاری" },
       ],
       kicker: "اختلافات و دعاوی تجاری در امارات",
@@ -23,8 +23,8 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
         "اختلاف تجاری معمولاً با چند ایمیل بی‌جواب و یک فاکتور مورد اعتراض شروع می‌شود و اگر بی‌نقشه جلو برود، ادله شما پراکنده می‌ماند. اگر دنبال وکیل تجاری در دبی هستید، مدارک‌تان را محرمانه می‌خوانم و شفاف می‌گویم کدام مسیر حقوقی در امارات برای پرونده شما منطقی است و چه مدرکی کم دارید.",
       ],
       buttons: [
-        { variant: "primary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
-        { variant: "secondary", href: "/contact", label: "تماس با من" },
+        { variant: "primary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+        { variant: "secondary", href: "/fa/contact", label: "تماس با من" },
       ],
       note: [
         "هفته‌ای یک روز، ",
@@ -304,8 +304,8 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
           "لازم نیست همه مدارک کامل باشد. یک نوبت بگیرید تا پرونده را با هم مرور کنیم، یا اول خلاصه آن را برای بررسی محرمانه بفرستید.",
         ],
         buttons: [
-          { variant: "primary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
-          { variant: "secondary", href: "/contact", label: "درخواست بررسی محرمانه پرونده" },
+          { variant: "primary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          { variant: "secondary", href: "/fa/contact", label: "درخواست بررسی محرمانه پرونده" },
         ],
       },
       {
@@ -369,12 +369,12 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
           {
             text: ["مبلغ روشن است و طرف مقابل فقط پرداخت نمی‌کند."],
             link: [
-              { t: "a", href: "/uae-asset-debt-recovery", c: ["وکیل وصول مطالبات در امارات"] },
+              { t: "a", href: "/fa/uae-asset-debt-recovery", c: ["وکیل وصول مطالبات در امارات"] },
             ],
           },
           {
             text: ["هنوز قراردادی امضا نشده و می‌خواهید آن را درست تنظیم کنید."],
-            link: [{ t: "a", href: "/commercial-contracts", c: ["وکیل قرارداد در دبی"] }],
+            link: [{ t: "a", href: "/fa/commercial-contracts", c: ["وکیل قرارداد در دبی"] }],
           },
           { text: ["اختلاف بین شرکای یک شرکت است."], link: ["وکیل اختلاف شرکا در دبی"] },
         ],
@@ -385,7 +385,7 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
         title: "پرونده شما را چه کسی بررسی می‌کند؟",
         intro: [
           "من، ",
-          { t: "a", href: "/", c: ["راحیل مصطفایی"] },
+          { t: "a", href: "/fa", c: ["راحیل مصطفایی"] },
           "، در دبی روی پرونده‌هایی کار می‌کنم که یک طرف آن‌ها تاجری است که قرارداد را به فارسی فهمیده و به انگلیسی امضا کرده. اگر پیش از انتخاب وکیل تجاری در دبی می‌خواهید اعتبار حرفه‌ای را خودتان بسنجید، از شماره ثبت من شروع کنید.",
         ],
         items: [
@@ -393,7 +393,7 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
             title: "مجوز",
             text: [
               "مشاور حقوقی ثبت‌شده در اداره امور حقوقی دولت دبی با شماره ",
-              { t: "a", href: "/about", c: [{ t: "ltr", c: ["L-07168"] }] },
+              { t: "a", href: "/fa/about", c: [{ t: "ltr", c: ["L-07168"] }] },
               ".",
             ],
           },
@@ -502,8 +502,12 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
           "اگر طرف مقابل موضع کتبی گرفته یا قرار است نامه‌ای رسمی بفرستید، پیش از آن مدارک را با هم مرور کنیم. اگر قرار است با وکیل تجاری در دبی مشورت کنید، پیش از اولین پاسخ رسمی وقت مناسب‌تری است. خلاصه پرونده را بفرستید یا مستقیم نوبت بگیرید.",
         ],
         buttons: [
-          { variant: "primary", href: "/contact", label: "درخواست بررسی محرمانه پرونده" },
-          { variant: "secondary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          { variant: "primary", href: "/fa/contact", label: "درخواست بررسی محرمانه پرونده" },
+          {
+            variant: "secondary",
+            href: "/fa/legal-consultation-booking",
+            label: "رزرو آنلاین نوبت",
+          },
         ],
         disclaimer: [
           "مطالب این صفحه اطلاع‌رسانی عمومی است و جای مشاوره درباره پرونده مشخص شما را نمی‌گیرد. هیچ نتیجه‌ای در هیچ پرونده‌ای تضمین نمی‌شود.",
@@ -615,8 +619,8 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
     hero: {
       breadcrumbLabel: "Breadcrumb",
       breadcrumb: [
-        { name: "Home", href: "/en" },
-        { name: "Legal Services in the UAE", href: "/en/services" },
+        { name: "Home", href: "/" },
+        { name: "Legal Services in the UAE", href: "/services" },
         { name: "Commercial Disputes" },
       ],
       kicker: "Commercial disputes in the UAE",
@@ -630,10 +634,10 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
       buttons: [
         {
           variant: "primary",
-          href: "/en/legal-consultation-booking",
+          href: "/legal-consultation-booking",
           label: "Book a consultation online",
         },
-        { variant: "secondary", href: "/en/contact", label: "Contact me" },
+        { variant: "secondary", href: "/contact", label: "Contact me" },
       ],
       note: [
         "One day each week, a ",
@@ -887,12 +891,12 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
         buttons: [
           {
             variant: "primary",
-            href: "/en/legal-consultation-booking",
+            href: "/legal-consultation-booking",
             label: "Book a consultation online",
           },
           {
             variant: "secondary",
-            href: "/en/contact",
+            href: "/contact",
             label: "Request a confidential case review",
           },
         ],
@@ -948,14 +952,12 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
           {
             text: ["The amount is clear and the other side simply will not pay."],
             link: [
-              { t: "a", href: "/en/uae-asset-debt-recovery", c: ["UAE debt and asset recovery"] },
+              { t: "a", href: "/uae-asset-debt-recovery", c: ["UAE debt and asset recovery"] },
             ],
           },
           {
             text: ["The contract has not been signed yet."],
-            link: [
-              { t: "a", href: "/en/commercial-contracts", c: ["Commercial contracts in Dubai"] },
-            ],
+            link: [{ t: "a", href: "/commercial-contracts", c: ["Commercial contracts in Dubai"] }],
           },
           {
             text: ["The dispute is between partners in one company."],
@@ -969,7 +971,7 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
         title: "Who reviews your case?",
         intro: [
           "I am ",
-          { t: "a", href: "/en", c: ["Rahil Mostafaei"] },
+          { t: "a", href: "/", c: ["Rahil Mostafaei"] },
           ", and in Dubai I work on cases where one side is a trader who understood the deal in Persian and signed it in English. If you are looking for a commercial lawyer in Dubai and want something you can verify, start with my registration number.",
         ],
         items: [
@@ -977,7 +979,7 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
             title: "Registration",
             text: [
               "Legal Consultant registered with the Government of Dubai Legal Affairs Department, number ",
-              { t: "a", href: "/en/about", c: ["L-07168"] },
+              { t: "a", href: "/about", c: ["L-07168"] },
               ".",
             ],
           },
@@ -1067,10 +1069,10 @@ export const commercialDisputesContent: Record<Locale, ServiceLandingContent> = 
           "If the other side has taken a written position, or you are about to send a formal letter, let's go through your documents before you reply, while what you write can still be shaped so it is not read against you. Send a summary or book a consultation directly.",
         ],
         buttons: [
-          { variant: "primary", href: "/en/contact", label: "Request a confidential case review" },
+          { variant: "primary", href: "/contact", label: "Request a confidential case review" },
           {
             variant: "secondary",
-            href: "/en/legal-consultation-booking",
+            href: "/legal-consultation-booking",
             label: "Book a consultation online",
           },
         ],

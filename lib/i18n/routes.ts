@@ -21,20 +21,20 @@ export type LocalizedRouteMap = Readonly<
  * Existing bilingual URL contract shared by SEO and navigation.
  */
 export const LOCALIZED_ROUTES: LocalizedRouteMap = {
-  home: { fa: "/", en: "/en" },
-  services: { fa: "/services", en: "/en/services" },
-  about: { fa: "/about", en: "/en/about" },
-  contact: { fa: "/contact", en: "/en/contact" },
-  international: { fa: "/international", en: "/en/international" },
+  home: { fa: "/fa", en: "/" },
+  services: { fa: "/fa/services", en: "/services" },
+  about: { fa: "/fa/about", en: "/about" },
+  contact: { fa: "/fa/contact", en: "/contact" },
+  international: { fa: "/fa/international", en: "/international" },
   commercialDisputes: {
-    fa: "/corporate-commercial-disputes",
-    en: "/en/corporate-commercial-disputes",
+    fa: "/fa/corporate-commercial-disputes",
+    en: "/corporate-commercial-disputes",
   },
-  assetRecovery: { fa: "/uae-asset-debt-recovery", en: "/en/uae-asset-debt-recovery" },
-  commercialContracts: { fa: "/commercial-contracts", en: "/en/commercial-contracts" },
+  assetRecovery: { fa: "/fa/uae-asset-debt-recovery", en: "/uae-asset-debt-recovery" },
+  commercialContracts: { fa: "/fa/commercial-contracts", en: "/commercial-contracts" },
   consultationBooking: {
-    fa: "/legal-consultation-booking",
-    en: "/en/legal-consultation-booking",
+    fa: "/fa/legal-consultation-booking",
+    en: "/legal-consultation-booking",
   },
 };
 

@@ -10,8 +10,8 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
     hero: {
       breadcrumbLabel: "مسیر صفحه",
       breadcrumb: [
-        { name: "خانه", href: "/" },
-        { name: "خدمات حقوقی در امارات", href: "/services" },
+        { name: "خانه", href: "/fa" },
+        { name: "خدمات حقوقی در امارات", href: "/fa/services" },
         { name: "بررسی و تنظیم قراردادهای تجاری" },
       ],
       kicker: "قرارداد تجاری، پیش از امضا یا بعد از آن",
@@ -23,8 +23,8 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
         "یک بند مبهم درباره پرداخت یا مرجع حل اختلاف، روز امضا بی‌خطر به نظر می‌رسد و بعد از آن می‌تواند ماه‌ها پرونده و هزینه بسازد. پیش‌نویس قرارداد، یا حتی قراردادی را که امضا کرده‌اید، برایم بفرستید. به‌عنوان وکیل قرارداد در دبی، همه ابعاد آن را به فارسی ساده برایتان روشن می‌کنم.",
       ],
       buttons: [
-        { variant: "primary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
-        { variant: "secondary", href: "/contact", label: "تماس با من" },
+        { variant: "primary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+        { variant: "secondary", href: "/fa/contact", label: "تماس با من" },
       ],
       note: [
         "برای ایرانیان هفته‌ای یک روز ",
@@ -256,8 +256,8 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
           "نوبت بگیرید تا اول درباره معامله حرف بزنیم، یا اگر پیش‌نویس آماده است، آن را از صفحه تماس برای بررسی بفرستید.",
         ],
         buttons: [
-          { variant: "primary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
-          { variant: "secondary", href: "/contact", label: "تماس با من" },
+          { variant: "primary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          { variant: "secondary", href: "/fa/contact", label: "تماس با من" },
         ],
         micro: ["پیش‌نویس شما فقط برای همین بررسی استفاده می‌شود و فرستادنش تعهدی ایجاد نمی‌کند."],
       },
@@ -323,7 +323,7 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
         items: [
           {
             text: ["طرف مقابل کالا را تحویل نداده، پول را نپرداخته یا قرارداد را اجرا نکرده است."],
-            link: [{ t: "a", href: "/corporate-commercial-disputes", c: ["وکیل تجاری در دبی"] }],
+            link: [{ t: "a", href: "/fa/corporate-commercial-disputes", c: ["وکیل تجاری در دبی"] }],
           },
           {
             text: ["اختلاف بین شرکا یا سهامداران یک شرکت در امارات است."],
@@ -337,7 +337,7 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
         title: "قرارداد شما را چه کسی می‌خواند؟",
         intro: [
           "من، ",
-          { t: "a", href: "/", c: ["راحیل مصطفایی"] },
+          { t: "a", href: "/fa", c: ["راحیل مصطفایی"] },
           "، قرارداد را با این سؤال می‌خوانم که اگر روزی کار به اختلاف کشید، همین متن چقدر از شما دفاع می‌کند. پیش از انتخاب وکیل قرارداد تجاری در امارات، اعتبار حرفه‌ای او را از شماره ثبتش بررسی کنید.",
         ],
         items: [
@@ -345,7 +345,7 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
             title: "مجوز",
             text: [
               "مشاور حقوقی ثبت‌شده در اداره امور حقوقی دولت دبی با شماره ",
-              { t: "a", href: "/about", c: [{ t: "ltr", c: ["L-07168"] }] },
+              { t: "a", href: "/fa/about", c: [{ t: "ltr", c: ["L-07168"] }] },
               ".",
             ],
           },
@@ -446,8 +446,12 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
           "بعد از امضا، تغییر متن معمولاً به رضایت طرف مقابل بستگی دارد. اگر پیش‌نویس در دست دارید، آن را برای بررسی محرمانه بفرستید یا نوبت بگیرید تا با وکیل قرارداد در دبی بندهای حساس را پیش از امضا مرور کنید.",
         ],
         buttons: [
-          { variant: "primary", href: "/contact", label: "درخواست بررسی محرمانه پرونده" },
-          { variant: "secondary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          { variant: "primary", href: "/fa/contact", label: "درخواست بررسی محرمانه پرونده" },
+          {
+            variant: "secondary",
+            href: "/fa/legal-consultation-booking",
+            label: "رزرو آنلاین نوبت",
+          },
         ],
         disclaimer: [
           "مطالب این صفحه اطلاع‌رسانی عمومی است و جایگزین مشاوره درباره قرارداد مشخص شما نیست. هیچ قراردادی هم همه اختلاف‌ها را از بین نمی‌برد.",
@@ -548,8 +552,8 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
     hero: {
       breadcrumbLabel: "Breadcrumb",
       breadcrumb: [
-        { name: "Home", href: "/en" },
-        { name: "Legal Services in the UAE", href: "/en/services" },
+        { name: "Home", href: "/" },
+        { name: "Legal Services in the UAE", href: "/services" },
         { name: "Commercial Contract Drafting and Review" },
       ],
       kicker: "Commercial contracts, before or after signing",
@@ -563,10 +567,10 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
       buttons: [
         {
           variant: "primary",
-          href: "/en/legal-consultation-booking",
+          href: "/legal-consultation-booking",
           label: "Book an appointment online",
         },
-        { variant: "secondary", href: "/en/contact", label: "Contact me" },
+        { variant: "secondary", href: "/contact", label: "Contact me" },
       ],
       note: [
         "One day a week I offer a ",
@@ -792,10 +796,10 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
         buttons: [
           {
             variant: "primary",
-            href: "/en/legal-consultation-booking",
+            href: "/legal-consultation-booking",
             label: "Book an appointment online",
           },
-          { variant: "secondary", href: "/en/contact", label: "Contact me" },
+          { variant: "secondary", href: "/contact", label: "Contact me" },
         ],
         micro: ["Your draft is used only for this review, and sending it creates no obligation."],
       },
@@ -871,7 +875,7 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
             link: [
               {
                 t: "a",
-                href: "/en/corporate-commercial-disputes",
+                href: "/corporate-commercial-disputes",
                 c: ["Commercial dispute legal consultant in Dubai"],
               },
             ],
@@ -888,7 +892,7 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
         title: "Who reads your contract?",
         intro: [
           "I, ",
-          { t: "a", href: "/en", c: ["Rahil Mostafaei"] },
+          { t: "a", href: "/", c: ["Rahil Mostafaei"] },
           ", read every contract with one question in mind: if this deal ever ends in a dispute, how well will this text defend you? Whoever you choose as a contract lawyer in Dubai, start by checking their registration number.",
         ],
         items: [
@@ -896,7 +900,7 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
             title: "Registration",
             text: [
               "legal consultant registered with the Government of Dubai Legal Affairs Department under number ",
-              { t: "a", href: "/en/about", c: [{ t: "ltr", c: ["L-07168"] }] },
+              { t: "a", href: "/about", c: [{ t: "ltr", c: ["L-07168"] }] },
               ".",
             ],
           },
@@ -979,10 +983,10 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
           "After signing, changing the text usually depends on the other side's consent. If you have a draft, send it for a confidential review or book an appointment to go through the sensitive clauses with a contract legal consultant in Dubai while they can still be changed.",
         ],
         buttons: [
-          { variant: "primary", href: "/en/contact", label: "Request a confidential case review" },
+          { variant: "primary", href: "/contact", label: "Request a confidential case review" },
           {
             variant: "secondary",
-            href: "/en/legal-consultation-booking",
+            href: "/legal-consultation-booking",
             label: "Book an appointment online",
           },
         ],
