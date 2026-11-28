@@ -10,8 +10,8 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
     hero: {
       breadcrumbLabel: "مسیر صفحه",
       breadcrumb: [
-        { name: "خانه", href: "/" },
-        { name: "خدمات حقوقی در امارات", href: "/services" },
+        { name: "خانه", href: "/fa" },
+        { name: "خدمات حقوقی در امارات", href: "/fa/services" },
         { name: "وصول مطالبات و بازیابی دارایی" },
       ],
       kicker: "فاکتور، چک یا حکم در امارات",
@@ -21,8 +21,8 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
         "فاکتوری که سررسیدش گذشته، چکی که برگشت خورده یا حکمی که هنوز اجرا نشده: پیش از هر هزینه‌ای باید روشن شود این طلب در امارات قابل وصول است یا نه. اگر دنبال وکیل وصول مطالبات در دبی هستید، مدارک طلب و وضعیت بدهکار را محرمانه بررسی می‌کنم و نتیجه را صریح و شفاف با شما در میان می‌گذارم.",
       ],
       buttons: [
-        { variant: "primary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
-        { variant: "secondary", href: "/contact", label: "تماس با من" },
+        { variant: "primary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+        { variant: "secondary", href: "/fa/contact", label: "تماس با من" },
       ],
       note: [
         "هفته‌ای یک روز برای ایرانیان ",
@@ -309,8 +309,8 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
           "لازم نیست همه مدارک کامل باشد. نوبت بگیرید تا طلب را با هم مرور کنیم، یا اول خلاصه آن را برای بررسی محرمانه بفرستید.",
         ],
         buttons: [
-          { variant: "primary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
-          { variant: "secondary", href: "/contact", label: "درخواست بررسی محرمانه پرونده" },
+          { variant: "primary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          { variant: "secondary", href: "/fa/contact", label: "درخواست بررسی محرمانه پرونده" },
         ],
       },
       {
@@ -354,7 +354,7 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
               "طرف مقابل اصل تعهد یا مبلغ را قبول ندارد؛ مثلاً می‌گوید کالا معیوب بوده یا کار ناقص انجام شده.",
             ],
             link: [
-              { t: "a", href: "/corporate-commercial-disputes", c: ["وکیل دعاوی تجاری در دبی"] },
+              { t: "a", href: "/fa/corporate-commercial-disputes", c: ["وکیل دعاوی تجاری در دبی"] },
             ],
           },
           { text: ["پای کلاهبرداری یا خیانت در امانت در میان است."], link: ["وکیل کیفری در دبی"] },
@@ -366,7 +366,7 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
         title: "پرونده طلب شما را چه کسی بررسی می‌کند؟",
         intro: [
           "من، ",
-          { t: "a", href: "/", c: ["راحیل مصطفایی"] },
+          { t: "a", href: "/fa", c: ["راحیل مصطفایی"] },
           "، در دبی طلب‌هایی را پیگیری می‌کنم که پشتشان فاکتور، چک یا حکم است و طلبکارشان می‌خواهد هر قدم برایش روشن باشد. پیش از انتخاب وکیل وصول مطالبات در امارات، بررسی اعتبار حرفه‌ای را از شماره ثبت شروع کنید.",
         ],
         items: [
@@ -374,7 +374,7 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
             title: "مجوز",
             text: [
               "مشاور حقوقی ثبت‌شده در اداره امور حقوقی دولت دبی با شماره ",
-              { t: "a", href: "/about", c: [{ t: "ltr", c: ["L-07168"] }] },
+              { t: "a", href: "/fa/about", c: [{ t: "ltr", c: ["L-07168"] }] },
               ".",
             ],
           },
@@ -482,8 +482,8 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
           "گذشت زمان معمولاً پیدا کردن مدارک و دارایی بدهکار را سخت‌تر می‌کند. اگر قرار است با وکیل وصول مطالبات در دبی مشورت کنید، هرچه زودتر مدارک مرور شود، انتخاب مسیر آسان‌تر است. خلاصه طلب را برای بررسی محرمانه بفرستید یا مستقیم نوبت بگیرید تا مسیر را با هم روشن کنیم.",
         ],
         buttons: [
-          { variant: "primary", href: "/contact", label: "درخواست بررسی محرمانه پرونده" },
-          { variant: "secondary", href: "/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          { variant: "primary", href: "/fa/contact", label: "درخواست بررسی محرمانه پرونده" },
+          { variant: "secondary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
         ],
         disclaimer: [
           "مطالب این صفحه اطلاع‌رسانی عمومی است و جای مشاوره درباره طلب مشخص شما را نمی‌گیرد. وصول هیچ طلبی تضمین نمی‌شود.",
@@ -597,8 +597,8 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
     hero: {
       breadcrumbLabel: "Breadcrumb",
       breadcrumb: [
-        { name: "Home", href: "/en" },
-        { name: "Legal Services in the UAE", href: "/en/services" },
+        { name: "Home", href: "/" },
+        { name: "Legal Services in the UAE", href: "/services" },
         { name: "Debt and Asset Recovery" },
       ],
       kicker: "Invoices, cheques and judgments in the UAE",
@@ -612,10 +612,10 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
       buttons: [
         {
           variant: "primary",
-          href: "/en/legal-consultation-booking",
+          href: "/legal-consultation-booking",
           label: "Book an appointment online",
         },
-        { variant: "secondary", href: "/en/contact", label: "Contact me" },
+        { variant: "secondary", href: "/contact", label: "Contact me" },
       ],
       note: [
         "One day each week, a ",
@@ -861,12 +861,12 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
         buttons: [
           {
             variant: "primary",
-            href: "/en/legal-consultation-booking",
+            href: "/legal-consultation-booking",
             label: "Book an appointment online",
           },
           {
             variant: "secondary",
-            href: "/en/contact",
+            href: "/contact",
             label: "Request a confidential case review",
           },
         ],
@@ -924,7 +924,7 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
             link: [
               {
                 t: "a",
-                href: "/en/corporate-commercial-disputes",
+                href: "/corporate-commercial-disputes",
                 c: ["Commercial dispute legal consultant in Dubai"],
               },
             ],
@@ -941,7 +941,7 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
         title: "Who reviews your claim?",
         intro: [
           "I am ",
-          { t: "a", href: "/en", c: ["Rahil Mostafaei"] },
+          { t: "a", href: "/", c: ["Rahil Mostafaei"] },
           ", and in Dubai I work on claims backed by an invoice, a cheque or a judgment, for creditors who want every step made clear. Before you choose a debt recovery legal consultant in Dubai, start by checking my registration.",
         ],
         items: [
@@ -949,7 +949,7 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
             title: "Registration",
             text: [
               "Legal Consultant registered with the Government of Dubai Legal Affairs Department, number ",
-              { t: "a", href: "/en/about", c: ["L-07168"] },
+              { t: "a", href: "/about", c: ["L-07168"] },
               ".",
             ],
           },
@@ -1022,10 +1022,10 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
           "Time usually makes documents and the debtor's assets harder to find. If you plan to speak with a debt recovery legal consultant in Dubai, the earlier your documents are reviewed, the easier the choice of route. Send a summary for confidential review, or book a meeting directly.",
         ],
         buttons: [
-          { variant: "primary", href: "/en/contact", label: "Request a confidential case review" },
+          { variant: "primary", href: "/contact", label: "Request a confidential case review" },
           {
             variant: "secondary",
-            href: "/en/legal-consultation-booking",
+            href: "/legal-consultation-booking",
             label: "Book an appointment online",
           },
         ],

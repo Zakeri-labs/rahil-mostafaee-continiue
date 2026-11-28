@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Marketing + booking site for a Dubai-based lawyer serving Iranian clients. Bilingual (English / Farsi) with Farsi/RTL as the default. Next.js 15 App Router, React 19, TypeScript (strict), Tailwind CSS v4, shadcn/ui. Generated from Lovable; deployed on Vercel.
+Marketing + booking site for a Dubai-based lawyer serving Iranian clients. Bilingual (English / Farsi) with English/LTR as the default (unprefixed URLs); Farsi/RTL lives below `/fa`. Next.js 15 App Router, React 19, TypeScript (strict), Tailwind CSS v4, shadcn/ui. Generated from Lovable; deployed on Vercel.
 
 See also `AGENTS.md` for contributor conventions (commit style, PR expectations, security notes).
 
@@ -61,7 +61,7 @@ with `NEXT_PUBLIC_SITE_URL=http://127.0.0.1:3000 npm run build`, then inspect `/
 
 ### i18n / RTL (`lib/i18n.tsx`)
 
-Custom lightweight context — no i18n library. English and Farsi dictionaries are inline objects (`en`, `fa`); `useI18n()` exposes `{ lang, setLang, t, dir }` and `t("some.key")` looks up the string (falls back to English, then the key). **Default language is `fa` (RTL).** The active language persists to `localStorage["lang"]`; an inline script in `app/layout.tsx` sets `<html dir/lang>` before hydration to avoid a flash. When adding user-facing copy, add both `en` and `fa` entries in `lib/i18n.tsx` and render via `t()` — do not hardcode strings.
+Custom lightweight context — no i18n library. English and Farsi dictionaries are inline objects (`en`, `fa`); `useI18n()` exposes `{ lang, setLang, t, dir }` and `t("some.key")` looks up the string (falls back to English, then the key). **Default language is `en` (LTR, unprefixed routes in `app/(en)`); Persian routes live in `app/(fa)/fa` and old `/en/*` URLs 308 to the unprefixed path.** The URL map is `LOCALIZED_ROUTES` in `lib/i18n/routes.ts`. The active language persists to `localStorage["lang"]`; an inline script in `app/layout.tsx` sets `<html dir/lang>` before hydration to avoid a flash. When adding user-facing copy, add both `en` and `fa` entries in `lib/i18n.tsx` and render via `t()` — do not hardcode strings.
 
 ### Booking system (`lib/booking/`)
 
