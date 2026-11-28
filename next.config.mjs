@@ -30,7 +30,7 @@ const nextConfig = {
       },
       {
         source: "/iran-uae-commercial-disputes",
-        destination: "/corporate-commercial-disputes/",
+        destination: "/fa/corporate-commercial-disputes/",
         permanent: true,
       },
     ];

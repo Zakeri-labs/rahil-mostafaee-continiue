@@ -7,7 +7,7 @@ import { LEADS_WHATSAPP_DISPLAY_NUMBER } from "@/lib/leads/config";
 import { FooterProfessionalRegistration } from "@/components/credentials/FooterProfessionalRegistration";
 
 export function Footer() {
-  const { t, dir } = useI18n();
+  const { t, dir, lang } = useI18n();
   return (
     <footer className="relative mt-32 border-t border-gold/10 bg-onyx" dir={dir}>
       <div className="mx-auto max-w-7xl px-6 lg:px-10 py-20">
@@ -91,11 +91,14 @@ export function Footer() {
                     {t("footer.link.about")}
                   </Link>
                 </li>
-                <li>
-                  <Link href="/blog" className="hover:text-ivory">
-                    {t("footer.link.insights")}
-                  </Link>
-                </li>
+                {/* The WordPress blog is Persian-only, like the blog link in Nav. */}
+                {lang === "fa" && (
+                  <li>
+                    <Link href="/blog" className="hover:text-ivory">
+                      {t("footer.link.insights")}
+                    </Link>
+                  </li>
+                )}
                 <li>
                   <Link href="/legal-consultation-booking" className="hover:text-ivory">
                     {t("footer.link.booking")}
