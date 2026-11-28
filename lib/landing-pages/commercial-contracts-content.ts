@@ -447,7 +447,11 @@ export const commercialContractsContent: Record<Locale, ServiceLandingContent> =
         ],
         buttons: [
           { variant: "primary", href: "/fa/contact", label: "درخواست بررسی محرمانه پرونده" },
-          { variant: "secondary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          {
+            variant: "secondary",
+            href: "/fa/legal-consultation-booking",
+            label: "رزرو آنلاین نوبت",
+          },
         ],
         disclaimer: [
           "مطالب این صفحه اطلاع‌رسانی عمومی است و جایگزین مشاوره درباره قرارداد مشخص شما نیست. هیچ قراردادی هم همه اختلاف‌ها را از بین نمی‌برد.",

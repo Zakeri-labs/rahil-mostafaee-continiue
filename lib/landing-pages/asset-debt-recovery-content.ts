@@ -483,7 +483,11 @@ export const assetDebtRecoveryContent: Record<Locale, ServiceLandingContent> = {
         ],
         buttons: [
           { variant: "primary", href: "/fa/contact", label: "درخواست بررسی محرمانه پرونده" },
-          { variant: "secondary", href: "/fa/legal-consultation-booking", label: "رزرو آنلاین نوبت" },
+          {
+            variant: "secondary",
+            href: "/fa/legal-consultation-booking",
+            label: "رزرو آنلاین نوبت",
+          },
         ],
         disclaimer: [
           "مطالب این صفحه اطلاع‌رسانی عمومی است و جای مشاوره درباره طلب مشخص شما را نمی‌گیرد. وصول هیچ طلبی تضمین نمی‌شود.",
